@@ -3,6 +3,8 @@
 * [OpenAPI Map](http://openapi-map.apihandyman.io/)
 * [OpenAPI-Specification/2.0.md at master · OAI/OpenAPI-Specification](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/2.0.md)
 * [API Handyman](https://apihandyman.io/)
+* [Thoughts on RESTful API Design](http://restful-api-design.readthedocs.io/en/latest/)
+* [Design Guidelines](http://apistylebook.com/design/guidelines/)
 * [GitHub Developer Guide](https://developer.github.com/)
 * [LINE ](https://developers.line.me/ja/docs/)
 * [Twitter Developers](https://developer.twitter.com/en/docs)
