@@ -6,6 +6,7 @@
 * [Thoughts on RESTful API Design](http://restful-api-design.readthedocs.io/en/latest/)
 * [Design Guidelines](http://apistylebook.com/design/guidelines/)
 * [GitHub Developer Guide](https://developer.github.com/)
+* [Google Cloud API  |  Cloud API  |  Google Cloud Platform](https://cloud.google.com/apis/docs/overview)
 * [LINE ](https://developers.line.me/ja/docs/)
 * [Twitter Developers](https://developer.twitter.com/en/docs)
 * [Facebook開発者ドキュメント - 開発者向けFacebook](https://developers.facebook.com/docs/)
@@ -15,3 +16,4 @@
 * [WooCommerce REST API](https://docs.woocommerce.com/document/woocommerce-rest-api/)
 * [Swagger に対する API Gateway 拡張 - Amazon API Gateway](https://docs.aws.amazon.com/ja_jp/apigateway/latest/developerguide/api-gateway-swagger-extensions.html)
 * [Qiita API v2ドキュメント - Qiita:Developer](https://qiita.com/api/v2/docs)
+* [Microsoft/api-guidelines: Microsoft REST API Guidelines](https://github.com/Microsoft/api-guidelines)
