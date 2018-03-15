@@ -8,3 +8,4 @@
 * [Mackerel API ドキュメント（v0）](https://mackerel.io/ja/api-docs/)
 * [WooCommerce REST API](https://docs.woocommerce.com/document/woocommerce-rest-api/)
 * [Swagger に対する API Gateway 拡張 - Amazon API Gateway](https://docs.aws.amazon.com/ja_jp/apigateway/latest/developerguide/api-gateway-swagger-extensions.html)
+* [Qiita API v2ドキュメント - Qiita:Developer](https://qiita.com/api/v2/docs)
