@@ -8,6 +8,7 @@
 * [Microsoft/api-guidelines: Microsoft REST API Guidelines](https://github.com/Microsoft/api-guidelines)
 * [marmelab/awesome-rest](https://github.com/marmelab/awesome-rest) リンク集的な
 * [API 設計ガイダンス | Microsoft Docs](https://docs.microsoft.com/ja-jp/azure/architecture/best-practices/api-design)
+* [API 設計ガイド  |  Cloud API  |  Google Cloud](https://cloud.google.com/apis/design/)
 
 # find
 
