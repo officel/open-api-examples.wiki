@@ -32,3 +32,4 @@
 
 # memo
 
+* [WebAPIでエラーをどう表現すべき？15のサービスを調査してみた - Qiita](https://qiita.com/suin/items/f7ac4de914e9f3f35884)
